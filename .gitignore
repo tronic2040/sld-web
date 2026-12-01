@@ -1,0 +1,4 @@
+# Keep local deployment notes out of Git & Cloudflare Pages
+README.md
+.DS_Store
+Thumbs.db
