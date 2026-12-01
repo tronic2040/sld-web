@@ -9,12 +9,8 @@ Multi-app static website for **SLD (Steven Leary)** designed to host:
 
 ---
 
-## Before Pushing: Update Your Support Email (10 Seconds)
-Search and replace `YOUR-SUPPORT-EMAIL@EXAMPLE.COM` with your real support email in:
-- `index.html`
-- `privacy.html`
-- `voltspool/index.html`
-- `voltspool/privacy.html`
+## Support Contact Email
+All pages are pre-configured with **`sldevelopment87@gmail.com`**.
 
 ---
 
